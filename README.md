@@ -8,7 +8,7 @@
 
 ## 📋 Project Overview
 
-This project applies professional-grade catastrophe (CAT) modelling methodology — the same techniques used at Swiss Re, Munich Re, Aon, and Verisk — to analyse natural disaster risk across 20 Indian states over a 25-year period (2000–2024).
+This project applies professional-grade catastrophe (CAT) modelling methodology the same techniques used at Swiss Re, Munich Re, Aon, and Verisk to analyse natural disaster risk across 20 Indian states over a 25-year period (2000–2024).
 
 **Key outputs:**
 - OEP & AEP Exceedance Probability (EP) curves by peril
@@ -114,8 +114,8 @@ AAL = Σ(Annual Aggregate Losses) / N simulated years
 ## 🔑 Key Findings
 
 1. **Flood** is the dominant peril by frequency (43% of events) and a major contributor to AAL
-2. **Cyclone** has the heaviest loss tail — highest OEP at 1-in-100yr+ return periods
-3. **Earthquake** shows widest OEP-AEP divergence — dominated by rare large events, not accumulation
+2. **Cyclone** has the heaviest loss tail highest OEP at 1-in-100yr+ return periods
+3. **Earthquake** shows widest OEP-AEP divergence dominated by rare large events, not accumulation
 4. **Bihar, Assam, UP** drive >35% of portfolio AAL; **Maharashtra** has highest absolute exposure
 5. **Jun–Sep** concentrates 65%+ of annual flood and landslide losses (monsoon)
 
